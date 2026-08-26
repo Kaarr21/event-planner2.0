@@ -1,0 +1,23 @@
+{
+  "name": "Event Planner (Laravel + Livewire + Vite)",
+  "user": "ubuntu",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "install": "./.cursor/install.sh",
+  "terminals": [
+    {
+      "name": "server",
+      "command": "php artisan serve --host=0.0.0.0 --port=8000"
+    },
+    {
+      "name": "vite",
+      "command": "npm run dev"
+    }
+  ],
+  "ports": [
+    { "name": "server", "port": 8000 },
+    { "name": "vite", "port": 5173 }
+  ]
+}
